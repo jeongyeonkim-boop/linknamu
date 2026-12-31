@@ -1,7 +1,7 @@
 export type Profile = {
   name: string;
   bio: string;
-  /** public/ 폴더 기준 이미지 경로 */
+  /** public/ 폴더 기준 경로 또는 외부 URL (외부 호스트는 next.config.ts에 등록) */
   image: string;
 };
 
@@ -13,9 +13,9 @@ export type LinkItem = {
 };
 
 export const profile: Profile = {
-  name: "김클로",
-  bio: "세계 최강 바이브코더",
-  image: "/profile.svg",
+  name: "김개발",
+  bio: "풀스택 개발자 : 요즘에는 개발에 관심이 많아요",
+  image: "https://placehold.co/320x320/orange/white/png",
 };
 
 // TODO: 보여주기용 더미 값입니다. 실제 링크로 교체하세요.
